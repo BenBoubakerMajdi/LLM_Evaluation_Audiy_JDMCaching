@@ -1,0 +1,46 @@
+2025-12-08T21:25:42.387+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : Starting JdmCacheApplication using Java 17.0.17 with PID 10760 (C:\Users\majdi\Desktop\jdm-cache\target\classes started by Majdi in C:\Users\majdi\Desktop\jdm-cache)
+2025-12-08T21:25:42.389+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-08T21:25:42.477+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-08T21:25:42.477+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-08T21:25:44.698+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-08T21:25:44.721+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-08T21:25:44.722+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-08T21:25:44.795+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-08T21:25:44.795+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2317 ms
+2025-12-08T21:25:45.221+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.jdm.JDMClient         : JDMClient initialized with baseUrl=https://jdm-api.demo.lirmm.fr
+2025-12-08T21:25:45.225+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.config.CacheConfig    : Creating default cache with strategy: lru
+2025-12-08T21:25:45.226+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.config.CacheConfig    : Creating LRU cache with maxSize=1000
+2025-12-08T21:25:45.227+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.cache.LRUCache        : LRUCache initialized with maxSize=1000
+2025-12-08T21:25:45.228+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.jdm.CachedJDMClient   : CachedJDMClient initialized
+2025-12-08T21:25:45.229+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.config.CacheConfig    : Creating TTL cache with duration=60000ms
+2025-12-08T21:25:45.231+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.cache.TTLCache        : TTLCache initialized with ttl=60000ms
+2025-12-08T21:25:45.913+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-12-08T21:25:45.925+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 4 endpoint(s) beneath base path '/actuator'
+2025-12-08T21:25:46.101+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2025-12-08T21:25:46.136+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : Started JdmCacheApplication in 4.391 seconds (process running for 5.432)
+2025-12-08T21:25:46.254+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : =================================================
+2025-12-08T21:25:46.254+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : Cache JDM Application started successfully!
+2025-12-08T21:25:46.254+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : API available at: http://localhost:8080/api/jdm
+2025-12-08T21:25:46.254+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : Cache stats: http://localhost:8080/api/jdm/cache/stats
+2025-12-08T21:25:46.254+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : Health check: http://localhost:8080/api/jdm/health
+2025-12-08T21:25:46.254+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : Actuator: http://localhost:8080/actuator
+2025-12-08T21:25:46.254+01:00  INFO 10760 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : =================================================
+2025-12-08T21:26:04.130+01:00  INFO 10760 --- [cache-jdm-api] [SpringApplicationShutdownHook] fr.lirmm.jdm_cache.cache.TTLCache        : TTLCache shutdown completed
+2025-12-08T21:26:06.621+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : Starting JdmCacheApplication using Java 17.0.17 with PID 18360 (C:\Users\majdi\Desktop\jdm-cache\target\classes started by Majdi in C:\Users\majdi\Desktop\jdm-cache)
+2025-12-08T21:26:06.623+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-08T21:26:06.729+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-08T21:26:06.729+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-08T21:26:09.021+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-08T21:26:09.144+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2414 ms
+2025-12-08T21:26:09.640+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.jdm.JDMClient         : JDMClient initialized with baseUrl=https://jdm-api.demo.lirmm.fr
+2025-12-08T21:26:09.644+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.config.CacheConfig    : Creating default cache with strategy: lru
+2025-12-08T21:26:09.644+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.config.CacheConfig    : Creating LRU cache with maxSize=1000
+2025-12-08T21:26:09.645+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.cache.LRUCache        : LRUCache initialized with maxSize=1000
+2025-12-08T21:26:09.646+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.jdm.CachedJDMClient   : CachedJDMClient initialized
+2025-12-08T21:26:09.647+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.config.CacheConfig    : Creating TTL cache with duration=60000ms
+2025-12-08T21:26:09.651+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.cache.TTLCache        : TTLCache initialized with ttl=60000ms
+2025-12-08T21:26:10.306+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-12-08T21:26:10.315+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 4 endpoint(s) beneath base path '/actuator'
+2025-12-08T21:26:10.391+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2025-12-08T21:26:10.412+01:00  INFO 18360 --- [cache-jdm-api] [restartedMain] fr.lirmm.jdm_cache.JdmCacheApplication   : Started JdmCacheApplication in 4.518 seconds (process running for 5.306)
+2025-12-08T21:26:10.442+01:00  INFO 18360 --- [cache-jdm-api] [SpringApplicationShutdownHook] fr.lirmm.jdm_cache.cache.TTLCache        : TTLCache shutdown completed

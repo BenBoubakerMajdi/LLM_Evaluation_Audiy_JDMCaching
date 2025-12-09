@@ -1,0 +1,55 @@
+spring:
+  application:
+    name: cache-jdm-api
+
+  # Configuration du serveur
+  servlet:
+    context-path: /api
+
+server:
+  port: 8080
+  error:
+    include-message: always
+    include-binding-errors: always
+
+# Configuration du cache
+cache:
+  lru:
+    max-size: 1000
+    enabled: true
+  ttl:
+    duration-ms: 60000  # 1 minute
+    enabled: true
+  default-strategy: lru
+
+# Configuration JDM API
+jdm:
+  api:
+    base-url: https://jdm-api.demo.lirmm.fr
+    connect-timeout: 10000
+    read-timeout: 30000
+
+# Actuator (monitoring)
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,info,caches
+  endpoint:
+    health:
+      show-details: always
+  metrics:
+    export:
+      simple:
+        enabled: true
+
+# Logging
+logging:
+  level:
+    root: INFO
+    com.hai916i.cachejdm: DEBUG
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+  file:
+    name: logs/cache-jdm.log

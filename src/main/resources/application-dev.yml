@@ -1,0 +1,18 @@
+# Configuration pour environnement de développement
+spring:
+  devtools:
+    restart:
+      enabled: true
+    livereload:
+      enabled: true
+
+cache:
+  lru:
+    max-size: 100  # Plus petit en dev
+  ttl:
+    duration-ms: 10000  # 10 secondes en dev
+
+logging:
+  level:
+    com.hai916i.cachejdm: TRACE
+    org.springframework.web: DEBUG
